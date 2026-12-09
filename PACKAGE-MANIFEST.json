@@ -28,5 +28,22 @@
     "db/docs/11-open-questions.md",
     "docs/handoffs/2026-12-09-database-documentation.md"
   ],
-  "migration_sql_included": false
+  "migration_sql_included": false,
+  "updated": "2026-12-09",
+  "rbac_update": {
+    "status": "proposed",
+    "human_user_classes": [
+      "Student",
+      "Administrator",
+      "Kitchen staff",
+      "Waiter",
+      "Counter manager"
+    ],
+    "new_document": "db/docs/12-stakeholders-rbac.md",
+    "notes": [
+      "Application-level RBAC is distinct from PostgreSQL connection roles.",
+      "Source-defined permissions are retained from Phase 3 Section 15.2.",
+      "Unspecified financial scopes and role overlap remain open decisions."
+    ]
+  }
 }

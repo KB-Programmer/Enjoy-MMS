@@ -72,3 +72,9 @@ Legend: S=SELECT, I=INSERT, U=UPDATE, D=DELETE, —=none. `M` means migration ow
 
 ## Important
 This matrix is a proposed least-privilege baseline, not final grants. Exact operations should be narrowed per endpoint and table. Avoid broad schema-wide UPDATE/DELETE grants. Database permissions do not replace backend RBAC.
+
+
+## Application RBAC boundary
+The database connection roles above are not the five human stakeholder roles. Application-level RBAC for Student, Administrator, Kitchen staff, Waiter, and Counter manager is specified in `12-stakeholders-rbac.md`. The NestJS backend must enforce those permissions and row-level ownership/workflow scopes. Do not attempt to represent each human role as a separate shared PostgreSQL login. The `app_runtime` connection remains the application's least-privilege database identity.
+
+Sensitive operations such as payment verification require an explicit application permission; administrator status alone does not grant them. Database grants are defense in depth and do not replace backend authorization.

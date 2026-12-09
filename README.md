@@ -19,7 +19,8 @@ This is documentation, not executable migrations. No migration SQL is included. 
 - `db/docs/03-data-dictionary.md` — source-supported fields and unresolved physical details
 - `db/docs/04-constraints-catalogue.md` — integrity rules and enforcement notes
 - `db/docs/05-index-plan.md` — index strategy
-- `db/docs/06-privilege-model.md` — database role matrix
+- `db/docs/06-privilege-model.md` — database role matrix and boundary from human RBAC
+- `db/docs/12-stakeholders-rbac.md` — five user classes, permission catalogue, role matrix, scopes, API enforcement, and authorization tests
 - `db/docs/07-transactions-concurrency.md` — transaction and race-condition requirements
 - `db/docs/08-states.md` — Mermaid lifecycle diagrams and writes
 - `db/docs/09-reporting-idempotency-audit.md` — views, idempotency, audit
@@ -43,3 +44,6 @@ This is documentation, not executable migrations. No migration SQL is included. 
 
 ## How to use
 Review `00-inventory-check.md` first. Then resolve the blocking items in `11-open-questions.md` with the product owner/database engineer before approving physical schema and migrations.
+
+## Human user roles and RBAC
+The package documents all five stakeholder classes—Student, Administrator, Kitchen staff, Waiter, and Counter manager—in `db/docs/12-stakeholders-rbac.md`. This is application-level RBAC and is separate from the three PostgreSQL connection roles. Source-defined permissions are preserved; unspecified financial/reporting scope and role-overlap decisions remain open for approval.
