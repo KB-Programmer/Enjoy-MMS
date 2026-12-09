@@ -1,0 +1,32 @@
+{
+  "project": "ENJOY MMS / USDMS",
+  "created": "2026-12-09",
+  "status": "proposed documentation baseline",
+  "table_candidates": 50,
+  "schemas": {
+    "identity": 8,
+    "contracts": 4,
+    "campus": 9,
+    "ops": 12,
+    "addons": 6,
+    "finance": 8,
+    "system": 3
+  },
+  "documentation_files": [
+    "README.md",
+    "db/docs/00-inventory-check.md",
+    "db/docs/01-schema-overview.md",
+    "db/docs/02-erd.md",
+    "db/docs/03-data-dictionary.md",
+    "db/docs/04-constraints-catalogue.md",
+    "db/docs/05-index-plan.md",
+    "db/docs/06-privilege-model.md",
+    "db/docs/07-transactions-concurrency.md",
+    "db/docs/08-states.md",
+    "db/docs/09-reporting-idempotency-audit.md",
+    "db/docs/10-seeds-tests-migrations.md",
+    "db/docs/11-open-questions.md",
+    "docs/handoffs/2026-12-09-database-documentation.md"
+  ],
+  "migration_sql_included": false
+}
